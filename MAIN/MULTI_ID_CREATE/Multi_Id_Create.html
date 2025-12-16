@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Multi-Day Visitor Pass</title>
+  <link rel="stylesheet" href="multi.css" />
+</head>
+<body>
+  <h1 class="page-title">Multi-Day Visitor Pass</h1>
+
+  <div class="main-container">
+
+    <!-- LEFT SECTION: FORM -->
+    <div class="form-section">
+      <h2>Enter Visitor Details</h2>
+
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Enter visitor name">
+
+      <label for="company">Company</label>
+      <input type="text" id="company" placeholder="Enter company name">
+
+      <label for="purpose">Purpose</label>
+      <input type="text" id="purpose" placeholder="Enter purpose">
+
+      <label for="startDate">Start Date</label>
+      <input type="date" id="startDate">
+
+      <label for="endDate">End Date</label>
+      <input type="date" id="endDate">
+
+      <label for="photo">Upload Photo</label>
+      <input type="file" id="photo" accept="image/*">
+
+      <div class="buttons">
+        <button id="saveBtn">💾 Save</button>
+        <button id="downloadBtn">⬇️ Download Excel</button>
+        <button id="printBtn">🖨️ Print Pass</button>
+        <button id="resetBtn">🧹 Reset</button>
+      </div>
+    </div>
+
+    <!-- RIGHT SECTION: PREVIEW -->
+    <div class="preview-section">
+      <div class="id-card" id="idCard">
+        <div class="header">
+          <h3>MULTI-DAY PASS</h3>
+        </div>
+
+        <div class="photo-box">
+          <img id="visitorPhoto" alt="Visitor Photo" />
+        </div>
+
+        <div class="details">
+          <p><strong>Name:</strong> <span id="displayName">---</span></p>
+          <p><strong>Company:</strong> <span id="displayCompany">---</span></p>
+          <p><strong>Purpose:</strong> <span id="displayPurpose">---</span></p>
+          <p><strong>From:</strong> <span id="displayStart">---</span></p>
+          <p><strong>To:</strong> <span id="displayEnd">---</span></p>
+        </div>
+
+        <div class="qr">
+          <img id="qrCode" alt="QR Code">
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Excel Library -->
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <script src="multi.js"></script>
+</body>
+</html>
